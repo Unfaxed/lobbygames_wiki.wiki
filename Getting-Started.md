@@ -10,8 +10,8 @@ Whether you have installed the plugin or not, you are welcome to join our discor
 
 # Creating your first Arena
 All Lobby Games happen inside an arena. You can create any number of arenas for as many games as you want. The arena is like the "screen" of the game -- you can build anything you want outside the arena (or use the pre-built maps), the plugin will only affect the blocks inside the arena. 
-To create an arena, use the command `/lg create <game>`, then follow the instructions in chat to define the bottom-left, top-right, and spawnpoint of the arena. Some games, such as soccer, will need more locations, such as where the nets are located. 
-When you are done setting locations, you can use the command `/lg save` to create the arena! Players can join with `/lg join <game>`. 
+
+To create an arena, use the command `/lg create <game>`, then follow the instructions in chat to define the bottom-left, top-right, and spawnpoint of the arena. When you are done setting locations, you can use the command `/lg save` to create the arena! Players can join with `/lg join <game>`. 
 If you want to set a leaderboard that is only for this arena, you can use `/lg set leaderboard` before you use /lg save. See the leaderboard section for more details. 
 
 # Joining Games
@@ -73,3 +73,12 @@ With permission `lobbygames.admin`:
 /lg create <game>
 /lg delete <game> <arena id>
 ```
+
+# Leaderboards
+There are both global and local leaderboards. Global leaderboards are for all of the arenas for a particular game, local leaderboards are specific to that arena. 
+
+To create a global leaderboard, use the command `/lg leaderboard create <game>`. This will place a new leaderboard where you are standing. You can also use `/lg leaderboard delete <game> [board id]` to remove the leaderboard. 
+
+To create a local leaderboard specific to an arena, while creating the arena (/lg create), before you finalize with /lg save, use the command `/lg set leaderboard` to create the local leaderboard where you are standing. 
+
+The leaderboard title, format, size, entry expiration time, and other properties can be configured.
