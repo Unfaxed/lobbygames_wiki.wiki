@@ -9,11 +9,11 @@ The custom events are:
 - `PlayerJoinLobbyGameEvent`: Called when a player successfully runs /lg join.
 - `PlayerQuitLobbyGameEvent`: Called any time a player leaves or gets kicked from a game. 
 
-You can use the following functions from each event:
+Each event has the following functions:
 - `getGameType()`
 - `getPlayer()`: For singleplayer games
 - `getPlayers()`: For multiplayer games
-- `getTimePlayed()`
+- `getTimePlayed()`: Seconds since the game started
 - `getGame()`: Get game interface for more data (note that this game is now inactive).
 
 In addition, GameWinEvent also has `getScore()`, the integer score from the game.
