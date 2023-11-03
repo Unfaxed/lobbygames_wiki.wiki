@@ -5,6 +5,8 @@ For commands, <> indicate a required parameter, and [] indicate an optional para
 # Installation
 After downloading, put the jar file in your plugins folder and restart the server. It will work on the default config settings, but feel free to change these! To create your first arena, do /lg create <game>, then follow the instructions in chat to set the locations that the game needs.
 
+## test banner
+
 # Discord Server
 Whether you have installed the plugin or not, you are welcome to join our discord server to get your questions answered: [https://discord.gg/yx9hUByTzq](https://discord.gg/yx9hUByTzq). There are also **pre-built maps and translated config files** available upon verifying your purchase!
 
