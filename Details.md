@@ -38,3 +38,20 @@ To create a global leaderboard, use the command `/lg leaderboard create <game>`.
 To create a local leaderboard specific to an arena, while creating the arena (/lg create), before you finalize with /lg save, use the command `/lg set leaderboard` to create the local leaderboard where you are standing. 
 
 The leaderboard title, format, size, entry expiration time, and other properties can be configured.
+
+# PlaceholderAPI
+LobbyGames supports PlaceholderAPI! No command is necessary to install the placeholders.
+```
+%lobbygames_game%
+%lobbygames_score%
+%lobbygames_time_played%
+%lobbygames_opponent_name%
+%lobbygames_arena_id%
+%lobbygames_<game>_highscore%
+%lobbygames_<game>_play_time%
+%lobbygames_<game>_games_played%
+%lobbygames_<game>_games_won%
+%lobbygames_<game>_leaderboard%
+%lobbygames_<game>_leaderboard_line<number>%
+```
+For leaderboard placeholders, at least 1 global leaderboard must be set up.
