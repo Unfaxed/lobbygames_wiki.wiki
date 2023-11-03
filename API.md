@@ -14,11 +14,22 @@ Some useful functions in the `LobbyGames` class are:
 - `getHighScoreRaw(UUID, GameType)`: Get the integer value for the player's high score for the game.
 - `getSecondsPlayed(UUID, GameType)`: Get the total duration the player has spent in the game type.
 - `getTimesWon(UUID, GameType)`: Get the number of games the player has won in for the game type.
+- `getArena(GameType, int id)`: Get an arena instance
 
 The backend uses the `Arena` object to store data about an arena, and the `Game` object to store data about the players, score, state, etc. of the game running in the arena. To get the Game a player is in, you can use `LobbyGames#getGame(Player)`. This will return null if the player is not in a game. Some useful functions in the Game interface are:
 - `getGameType()`
+- `getDuration()`: Number of seconds the player spent in the game.
 - `getPlayer1()`: For singleplayer games
 - `getPlayers()`: For multiplayer games
 - `getArena()`
+
+With the `Arena` interface:
+- `getID()`: Return the arena ID
+- `getHostingGame()`: Returns null if no game is running in the arena, otherwise returns the Game
+
+Each individual Game interface (`me.c7dev.lobbygames.games.Snake`, `.Soccer`, `.T048`, etc.) is an extension of the `Game` interface. Depending on the type of game, some common functions are:
+- `getScore(Player)`
+- `win()`, `win(Player)`, or `die()`
+- `reset()`: Brings the arena to its starting state. 
 
 The above functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
