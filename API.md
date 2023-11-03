@@ -4,10 +4,17 @@ Warning: The below functions and events are completely safe to use, but no suppo
 
 # Custom Events
 The custom events are:
-- GameEndEvent: Called when a game has disbanded.
-- GameWinEvent: Called when a player wins a game.
-- PlayerJoinLobbyGameEvent: Called when a player successfully runs /lg join.
-- PlayerQuitLobbyGameEvent: Called any time a player leaves or gets kicked from a game. 
+- `GameEndEvent`: Called when a game has disbanded.
+- `GameWinEvent`: Called when a player wins a game.
+- `PlayerJoinLobbyGameEvent`: Called when a player successfully runs /lg join.
+- `PlayerQuitLobbyGameEvent`: Called any time a player leaves or gets kicked from a game. 
+
+You can use the following functions from each event:
+- `getGameType()`
+- `getPlayer()`: For singleplayer games
+- `getPlayers()`: For multiplayer games
+- `getTimePlayed()`
+- `getGame()`: Get game interface for more data (note that this game is now inactive).
 
 # LobbyGames class
 Some useful functions in the `LobbyGames` class are:
