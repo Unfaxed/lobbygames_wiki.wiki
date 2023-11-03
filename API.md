@@ -1,11 +1,15 @@
 LobbyGames has API functionality. Most of the important functions are in the LobbyGames class (`me.c7dev.lobbygames.LobbyGames`). There are also custom events that can be used in the `me.c7dev.lobbygames.api.events` package.
 
+Warning: The below functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
+
+# Custom Events
 The custom events are:
 - GameEndEvent: Called when a game has disbanded.
-- GameWinEvent: Called when a game is disbanded, but a winner is declared.
+- GameWinEvent: Called when a player wins a game.
 - PlayerJoinLobbyGameEvent: Called when a player successfully runs /lg join.
-- PlayerQuitLobbyGameEvent: Called any time a player leaves or gets kicked from a game.
+- PlayerQuitLobbyGameEvent: Called any time a player leaves or gets kicked from a game. 
 
+# LobbyGames class
 Some useful functions in the `LobbyGames` class are:
 - `joinPlayer(Player, GameType)`: Equivalent to the player using /lg join.
 - `quitPlayer(UUID)`: Equivalent to the player using /lg quit.
@@ -16,20 +20,35 @@ Some useful functions in the `LobbyGames` class are:
 - `getTimesWon(UUID, GameType)`: Get the number of games the player has won in for the game type.
 - `getArena(GameType, int id)`: Get an arena instance
 
-The backend uses the `Arena` object to store data about an arena, and the `Game` object to store data about the players, score, state, etc. of the game running in the arena. To get the Game a player is in, you can use `LobbyGames#getGame(Player)`. This will return null if the player is not in a game. Some useful functions in the Game interface are:
+# Game class
+The backend uses the `Game` object to store data about the players, score, state, etc. of the game running in the arena. To get the Game a player is in, you can use `LobbyGames#getGame(Player)`. This will return null if the player is not in a game. Some useful functions in the `Game` interface are:
 - `getGameType()`
-- `getDuration()`: Number of seconds the player spent in the game.
+- `getDuration()`: Number of seconds since the game started.
 - `getPlayer1()`: For singleplayer games
 - `getPlayers()`: For multiplayer games
 - `getArena()`
-
-With the `Arena` interface:
-- `getID()`: Return the arena ID
-- `getHostingGame()`: Returns null if no game is running in the arena, otherwise returns the Game
+- `isActive()`: If the game is currently running
+- `wasActive()`: If the game is/was active in the present or past.
 
 Each individual Game interface (`me.c7dev.lobbygames.games.Snake`, `.Soccer`, `.T048`, etc.) is an extension of the `Game` interface. Depending on the type of game, some common functions are:
 - `getScore(Player)`
 - `win()`, `win(Player)`, or `die()`
 - `reset()`: Brings the arena to its starting state. 
 
-The above functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
+# Arena class
+The `Arena` class is used to store all information about a defined arena, whether or not a game is currently running in it. 
+- `getID()`: Return the arena ID
+- `isHostingGame()`: If the arena is occupied
+- `getHostingGame()`: Returns null if no game is running in the arena, otherwise returns the Game
+
+# Example Code
+A simple event that broadcasts and gives a reward when a player gets a good score in Snake:
+```
+@EventHandler
+public void onWin(GameWinEvent e) {
+	if (e.getGameType() == GameType.SNAKE && e.getScore() > 100) {
+		Bukkit.broadcastMessage(ChatColor.translateAlternateColorCodes('&', "&2&l" + e.getPlayer() + " &a&lgot " + e.getScore() + " apples in Snake!"));
+		vault.depositPlayer(e.getPlayer(), 100 + (e.getScore()/10.0));
+	}
+}
+```
