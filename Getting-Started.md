@@ -1,3 +1,5 @@
+For commands, <> indicate a required parameter, and [] indicate an optional parameter.
+
 # Installation
 After downloading, put the jar file in your plugins folder and restart the server. It will work on the default config settings, but feel free to change these! To create your first arena, do /lg create <game>, then follow the instructions in chat to set the locations that the game needs.
 
