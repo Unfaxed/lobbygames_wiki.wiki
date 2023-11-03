@@ -42,11 +42,11 @@ The `Arena` class is used to store all information about a defined arena, whethe
 - `getHostingGame()`: Returns null if no game is running in the arena, otherwise returns the Game
 
 # Example Code
-A simple event that broadcasts and gives a reward when a player gets a good score in Snake:
+A simple event that broadcasts a message and uses a formula to calculate a reward when a player gets a good score in Snake:
 ```
 @EventHandler
 public void onSnakeWin(GameWinEvent e) {
-	if (e.getGameType() == GameType.SNAKE && e.getScore() > 100) {
+	if (e.getGameType() == GameType.SNAKE && e.getScore() > 50) {
 		Bukkit.broadcastMessage(ChatColor.translateAlternateColorCodes('&', "&2&l" + e.getPlayer() + " &a&lgot " + e.getScore() + " apples in Snake!"));
 		vault.depositPlayer(e.getPlayer(), 100 + (e.getScore()/10.0));
 	}
