@@ -1,0 +1,24 @@
+LobbyGames has API functionality. Most of the important functions are in the LobbyGames class (`me.c7dev.lobbygames.LobbyGames`). There are also custom events that can be used in the `me.c7dev.lobbygames.api.events` package.
+
+The custom events are:
+- GameEndEvent: Called when a game has disbanded.
+- GameWinEvent: Called when a game is disbanded, but a winner is declared.
+- PlayerJoinLobbyGameEvent: Called when a player successfully runs /lg join.
+- PlayerQuitLobbyGameEvent: Called any time a player leaves or gets kicked from a game.
+
+Some useful functions in the `LobbyGames` class are:
+- `joinPlayer(Player, GameType)`: Equivalent to the player using /lg join.
+- `quitPlayer(UUID)`: Equivalent to the player using /lg quit.
+- `getGame(UUID)`: Get the instance of a Player's game (described below).
+- `getHighScore(UUID, GameType)`: Get the display score for the player for the game (Ex: "1:02" seconds in Minesweeper)
+- `getHighScoreRaw(UUID, GameType)`: Get the integer value for the player's high score for the game.
+- `getSecondsPlayed(UUID, GameType)`: Get the total duration the player has spent in the game type.
+- `getTimesWon(UUID, GameType)`: Get the number of games the player has won in for the game type.
+
+The backend uses the `Arena` object to store data about an arena, and the `Game` object to store data about the players, score, state, etc. of the game running in the arena. To get the Game a player is in, you can use `LobbyGames#getGame(Player)`. This will return null if the player is not in a game. Some useful functions in the Game interface are:
+- `getGameType()`
+- `getPlayer1()`: For singleplayer games
+- `getPlayers()`: For multiplayer games
+- `getArena()`
+
+The above functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
