@@ -14,4 +14,20 @@
 
 # [Plugin Details](https://github.com/standardProton/lobbygames_wiki/wiki/Details)
 
+[Permissions](https://github.com/standardProton/lobbygames_wiki/wiki/Details#permissions)
+
+[Leaderboards](https://github.com/standardProton/lobbygames_wiki/wiki/Details#leaderboards)
+
+[PlaceholderAPI](https://github.com/standardProton/lobbygames_wiki/wiki/Details#placeholderapi)
+
 # [API](https://github.com/standardProton/lobbygames_wiki/wiki/API)
+
+[Custom Events](https://github.com/standardProton/lobbygames_wiki/wiki/API#custom-events)
+
+[Main Class](https://github.com/standardProton/lobbygames_wiki/wiki/API#lobbygames-class)
+
+[Game Class](https://github.com/standardProton/lobbygames_wiki/wiki/API#game-class)
+
+[Arena Class](https://github.com/standardProton/lobbygames_wiki/wiki/API#arena-class)
+
+[Example Code](https://github.com/standardProton/lobbygames_wiki/wiki/API#example-code)
