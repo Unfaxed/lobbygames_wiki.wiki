@@ -1,6 +1,6 @@
 LobbyGames has API functionality. Most of the important functions are in the LobbyGames class (`me.c7dev.lobbygames.LobbyGames`). There are also custom events that can be used in the `me.c7dev.lobbygames.api.events` package.
 
-Warning: The below functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
+**Warning:** The below functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
 
 # Custom Events
 The custom events are:
@@ -15,6 +15,7 @@ You can use the following functions from each event:
 - `getPlayers()`: For multiplayer games
 - `getTimePlayed()`
 - `getGame()`: Get game interface for more data (note that this game is now inactive).
+
 In addition, GameWinEvent also has `getScore()`, the integer score from the game.
 
 # LobbyGames class
