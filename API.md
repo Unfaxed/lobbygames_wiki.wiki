@@ -15,6 +15,7 @@ You can use the following functions from each event:
 - `getPlayers()`: For multiplayer games
 - `getTimePlayed()`
 - `getGame()`: Get game interface for more data (note that this game is now inactive).
+In addition, GameWinEvent also has `getScore()`, the integer score from the game.
 
 # LobbyGames class
 Some useful functions in the `LobbyGames` class are:
