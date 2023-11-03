@@ -1,6 +1,4 @@
 # [Getting Started](https://github.com/standardProton/lobbygames_wiki/wiki/Getting-Started)
-[Welcome](https://github.com/standardProton/lobbygames_wiki/wiki/Getting-Started#welcome)
-
 [Installation](https://github.com/standardProton/lobbygames_wiki/wiki/Getting-Started#installation)
 
 [Discord Server](https://github.com/standardProton/lobbygames_wiki/wiki/Getting-Started#discord-server)
