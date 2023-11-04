@@ -11,12 +11,13 @@ The custom events are:
 
 Each event has the following functions:
 - `getGameType()`
-- `getPlayer()`: For singleplayer games
-- `getPlayers()`: For multiplayer games
+- `getPlayer()`: Returns the winner of the game
+- `getPlayers()`: The list of all players in the game
 - `getTimePlayed()`: Seconds since the game started
 - `getGame()`: Get game interface for more data (note that this game is now inactive).
 
 In addition, GameWinEvent also has `getScore()`, the integer score from the game.
+For team games like soccer, a GameWinEvent will be called for all of the players in the winning team.
 
 # LobbyGames class
 Some useful functions in the `LobbyGames` class are:
