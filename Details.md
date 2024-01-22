@@ -53,5 +53,8 @@ LobbyGames supports PlaceholderAPI! No command is necessary to install the place
 %lobbygames_<game>_games_won%
 %lobbygames_<game>_leaderboard%
 %lobbygames_<game>_leaderboard_line<number>%
+%lobbygames_<game>_leaderboard_line<number>_player%
+%lobbygames_<game>_leaderboard_line<number>_score%
+%lobbygames_<game>_leaderboard_line<number>_rawscore%
 ```
 For leaderboard placeholders, at least 1 global leaderboard must be set up.
