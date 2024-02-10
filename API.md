@@ -41,7 +41,7 @@ The backend uses the `Game` object to store data about the players, score, state
 - `wasActive()`: If the game is/was active in the present or past.
 
 Each individual Game interface (`me.c7dev.lobbygames.games.Snake`, `.Soccer`, `.T048`, etc.) is an extension of the `Game` interface. Depending on the type of game, some common functions are:
-- `getScore(Player)`
+- `getScore()` or `getScore(Player)`
 - `win()`, `win(Player)`, or `die()`
 - `reset()`: Brings the arena to its starting state. 
 
