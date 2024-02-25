@@ -29,6 +29,7 @@ Some useful functions in the `LobbyGames` class are:
 - `getSecondsPlayed(UUID, GameType)`: Get the total duration the player has spent in the game type.
 - `getTimesWon(UUID, GameType)`: Get the number of games the player has won in for the game type.
 - `getArena(GameType, int id)`: Get an arena instance
+
 You will need an instance of the class, for example with `LobbyGames.getPlugin(LobbyGames.class)`
 
 # Game class
