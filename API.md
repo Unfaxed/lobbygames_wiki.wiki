@@ -29,6 +29,7 @@ Some useful functions in the `LobbyGames` class are:
 - `getSecondsPlayed(UUID, GameType)`: Get the total duration the player has spent in the game type.
 - `getTimesWon(UUID, GameType)`: Get the number of games the player has won in for the game type.
 - `getArena(GameType, int id)`: Get an arena instance
+You will need an instance of the class, for example with `LobbyGames.getPlugin(LobbyGames.class)`
 
 # Game class
 The backend uses the `Game` object to store data about the players, score, state, etc. of the game running in the arena. To get the Game a player is in, you can use `LobbyGames#getGame(Player)`. This will return null if the player is not in a game. Some useful functions in the `Game` interface are:
