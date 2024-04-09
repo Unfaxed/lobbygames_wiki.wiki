@@ -52,6 +52,7 @@ LobbyGames supports PlaceholderAPI! No command is necessary to install the place
 %lobbygames_<game>_games_played%
 %lobbygames_<game>_games_won%
 %lobbygames_<game>_leaderboard%
+%lobbygames_<game>_<arenaId>_score%
 %lobbygames_<game>_leaderboard_line<number>%
 %lobbygames_<game>_leaderboard_line<number>_player%
 %lobbygames_<game>_leaderboard_line<number>_score%
