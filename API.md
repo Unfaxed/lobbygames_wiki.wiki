@@ -60,7 +60,7 @@ A simple event that broadcasts a message and uses a formula to calculate a rewar
 public void onSnakeWin(GameWinEvent e) {
 	if (e.getGameType() == GameType.SNAKE) {
 		if (e.getScore() >= 100) {
-			Bukkit.broadcastMessage(ChatColor.translateAlternateColorCodes('&', "&2&l" + e.getPlayer() + " &a&lgot " + e.getScore() + " apples in Snake!"));
+			Bukkit.broadcastMessage(ChatColor.translateAlternateColorCodes('&', "&2&l" + e.getPlayer().getName() + " &a&lgot " + e.getScore() + " apples in Snake!"));
 			vault.depositPlayer(e.getPlayer(), 100 + (e.getScore()/2.0));
 		}
 		else vault.depositPlayer(e.getPlayer(), 20);
