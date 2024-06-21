@@ -8,6 +8,8 @@ The custom events are:
 - `GameWinEvent`: Called when a player wins a game.
 - `PlayerJoinLobbyGameEvent`: Called when a player successfully runs /lg join.
 - `PlayerQuitLobbyGameEvent`: Called any time a player leaves or gets kicked from a game. 
+- `SpectatorJoinLobbyGameEvent`: Called when a spectator joins Soccer
+- `SpectatorQuitLobbyGameEvent`: Called when a spectator leaves Soccer
 
 Each event has the following functions:
 - `getGameType()`
