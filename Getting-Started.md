@@ -4,10 +4,10 @@ For commands, <> indicate a required parameter, and [] indicate an optional para
 After downloading, put the jar file in your plugins folder and restart the server. It will work on the default config settings, but feel free to change these! To create your first arena, do /lg create <game>, then follow the instructions in chat to set the locations that the game needs.
 
 # Discord Server
-Whether you have installed the plugin or not, you are welcome to join our discord server to get your questions answered: [https://discord.gg/yx9hUByTzq](https://discord.gg/yx9hUByTzq). There are also **pre-built maps and translated config files** available upon verifying your purchase!
+Whether you have installed the plugin or not, you are welcome to join our discord server to get your questions answered: [https://discord.gg/yx9hUByTzq](https://discord.gg/yx9hUByTzq). There are also **pre-built maps and translated config files** available upon verifying your purchase on discord!
 
 # Creating your first Arena
-All Lobby Games happen inside an arena. You can create any number of arenas for as many games as you want. The arena is like the "screen" of the game -- you can build anything you want outside the arena (or use the pre-built maps), the plugin will only affect the blocks inside the arena. 
+All Lobby Games happen inside an arena. You can create any number of arenas for as many games as you want. The arena is like the "screen" of the game -- you can build anything you want outside the arena (or use the pre-built maps from the discord server), the plugin will only affect the blocks inside the arena. 
 
 To create an arena, use the command `/lg create <game>`, then follow the instructions in chat to define the bottom-left, top-right, and spawnpoint of the arena. When you are done setting locations, you can use the command `/lg save` to create the arena! Players can join with `/lg join <game>`. 
 If you want to set a leaderboard that is only for this arena, you can use `/lg set leaderboard` before you use /lg save. See the leaderboard section for more details. 
