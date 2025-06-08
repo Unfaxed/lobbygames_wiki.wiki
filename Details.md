@@ -59,3 +59,12 @@ LobbyGames supports PlaceholderAPI! No command is necessary to install the place
 %lobbygames_<game>_leaderboard_line<number>_rawscore%
 ```
 For leaderboard placeholders, at least 1 global leaderboard must be set up.
+
+## System Variables
+
+Instead of putting MySQL credentials in config.yml, a more secure alternative is to have them as environment variables. Any environment variables will override the values in the config and the plugin will log which one's it found on server boot:
+
+- `LOBBYGAMES_MYSQL_HOST`
+- `LOBBYGAMES_MYSQL_USERNAME`
+- `LOBBYGAMES_MYSQL_PASSWORD`
+- `LOBBYGAMES_MYSQL_NAME`
