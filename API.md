@@ -1,6 +1,6 @@
 LobbyGames has API functionality. Most of the important functions are in the LobbyGames class (`me.c7dev.lobbygames.LobbyGames`). There are also custom events that can be used in the `me.c7dev.lobbygames.api.events` package.
 
-**Warning:** The below functions and events are completely safe to use, but no support will be given for errors or undefined behavior if you are using functions not listed here. This is because the more complex and fine-grained functions do not check all edge cases. 
+**Note:** There are more complex public functions that offer slightly better performance because they assume certain prior conditions are met, have to do less lookups, etc. The functions below are the most basic ways to interact with the plugin, as these functions will perform all necessary checks and lookups. 
 
 # Custom Events
 The custom events are:
